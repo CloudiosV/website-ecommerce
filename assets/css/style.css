@@ -1,0 +1,52 @@
+* {
+    font-family: 'Poppins';
+}
+
+:root {
+    /* Base Color */
+    --primary-color: #16181C;
+    --secondary-color: #26292F;
+    --ascent-color: #22FF84;
+    --ascent2-color: #FFFFFF;
+
+    /* Text Color */
+    --text-primary: #22FF84;
+    --text-secondary: #FFFFFF;
+    --text-ascent: #16181C;
+}
+
+/* Background Classes */
+.bg-primary-custom {
+    background-color: var(--primary-color) !important;
+}
+  
+.bg-secondary-custom {
+    background-color: var(--secondary-color) !important;
+}
+
+.bg-ascent {
+    background-color: var(--ascent-color) !important;
+}
+
+.bg-ascent2 {
+    background-color: var(--ascent2-color) !important;
+}
+  
+/* Text Color Classes */
+.text-primary-custom {
+    color: var(--text-primary) !important;
+}
+
+.text-secondary-custom {
+    color: var(--text-secondary) !important;
+}
+
+.text-ascent {
+    color: var(--text-ascent) !important;
+}
+
+/* Hover Effect */
+.hover-bg-ascent:hover {
+    background-color: var(--ascent-color);
+    filter: brightness(50%);
+}
